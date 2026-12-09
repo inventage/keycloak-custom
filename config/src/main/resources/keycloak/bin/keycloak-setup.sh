@@ -24,7 +24,7 @@ runKeycloakConfigCli() {
   echo "Use keycloak-config-cli with client '${KEYCLOAK_CLIENTID}'"
   # run keycloak-config-cli
   # https://github.com/adorsys/keycloak-config-cli#keycloak-options
-  java -jar "${BASEDIR}"/client/keycloak-config-cli-"${keycloak-config-cli.version}".jar \
+  java -jar "${BASEDIR}"/client/keycloak-config-cli-"${keycloak-config-cli.keyloak.version}"_"${keycloak-config-cli.version}".jar \
     --keycloak.url=http://localhost:8080/ \
     --keycloak.ssl-verify=true \
     --keycloak.availability-check.enabled=true \

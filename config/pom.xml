@@ -24,6 +24,26 @@
     <build>
         <plugins>
             <plugin>
+                <!-- file is cached in ~/.m2/repository/.cache/ -->
+                <groupId>com.googlecode.maven-download-plugin</groupId>
+                <artifactId>download-maven-plugin</artifactId>
+                <executions>
+                    <execution>
+                        <id>download-keycloak-config-cli</id>
+                        <phase>generate-resources</phase>
+                        <goals>
+                            <goal>wget</goal>
+                        </goals>
+                        <configuration>
+                            <url>https://github.com/adorsys/keycloak-config-cli/releases/download/${keycloak-config-cli.version}/keycloak-config-cli-${keycloak-config-cli.keyloak.version}.jar</url>
+                            <outputDirectory>${project.basedir}/src/main/resources/keycloak/bin/client</outputDirectory>
+                            <outputFileName>keycloak-config-cli-${keycloak-config-cli.keyloak.version}_${keycloak-config-cli.version}.jar</outputFileName>
+                            <sha256>${keycloak-config-cli.sha}</sha256>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+            <plugin>
                 <!-- substitute variables -->
                 <artifactId>maven-resources-plugin</artifactId>
                 <executions>
