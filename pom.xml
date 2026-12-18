@@ -34,7 +34,7 @@
         <helm.registry>ghcr.io/inventage/keycloak-custom</helm.registry>
         <!-- versions -->
         <keycloak.version>26.8.3</keycloak.version> <!-- update also keycloak-config-cli.version -->
-        <keycloak-config-cli.keyloak.version>26.8.1</keycloak-config-cli.keyloak.version>
+        <keycloak-config-cli.keycloak.version>26.8.1</keycloak-config-cli.keyloak.version>
         <keycloak-config-cli.version>v6.6.0</keycloak-config-cli.version> <!-- from https://github.com/adorsys/keycloak-config-cli/releases -->
         <keycloak-config-cli.sha>41fc3a12de28279a0eb4ac9b100ef3df80b0e772d9843bfa87877ef929d3593d</keycloak-config-cli.sha>
         <auto-service.version>1.1.1</auto-service.version>
